@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#5b54e8">
-<meta name="description" content="学习总站：诊断学、儿科学、药理学、口腔组织病理学、口腔解剖生理学、医学统计学刷题站，以及导游证刷题与云南导游英语面试伴学。">
-<title>学习总站 · 所有刷题站</title>
+<meta name="description" content="学习总站：医学统计学、诊断学、儿科学、药理学、口腔组织病理学、口腔解剖生理学，6 门医学专业课刷题站统一入口。">
+<title>学习总站 · 医学刷题站</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235b54e8'/%3E%3Crect x='14' y='14' width='15' height='15' rx='4' fill='%23fff'/%3E%3Crect x='35' y='14' width='15' height='15' rx='4' fill='%23fff' opacity='.85'/%3E%3Crect x='14' y='35' width='15' height='15' rx='4' fill='%23fff' opacity='.85'/%3E%3Crect x='35' y='35' width='15' height='15' rx='4' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -80,7 +80,7 @@ html[data-theme="dark"] .hero-eyebrow{color:#9a9dd6}
 .btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
 .btn-ghost[hidden]{display:none}
 #resumeName{max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.hero-stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px;max-width:520px}
+.hero-stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px;max-width:360px}
 .hstat{background:var(--glass);border:1px solid var(--glass-line);border-radius:16px;padding:11px 14px 10px;
   display:flex;flex-direction:column;gap:1px;backdrop-filter:blur(6px)}
 .hstat b{font-size:22px;font-weight:900;letter-spacing:-.6px;line-height:1.25}
@@ -97,14 +97,6 @@ html[data-theme="dark"] .hero-eyebrow{color:#9a9dd6}
 #search{flex:1;min-width:0;height:100%;border:none;outline:none;background:transparent;color:var(--text);font-size:14px}
 #search::placeholder{color:var(--muted)}
 #search::-webkit-search-cancel-button{cursor:pointer}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
-.chips::-webkit-scrollbar{display:none}
-.chip{height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);
-  color:var(--sub);font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:.18s}
-.chip i{font-style:normal;font-size:11px;font-weight:700;opacity:.72}
-.chip:hover{border-color:var(--primary);color:var(--primary)}
-.chip.on{background:var(--primary);border-color:var(--primary);color:var(--on-primary);box-shadow:0 8px 18px rgba(91,84,232,.26)}
-.chip.on i{opacity:.85}
 
 /* ===== 分组与卡片 ===== */
 main{padding-top:2px}
@@ -114,7 +106,6 @@ main{padding-top:2px}
 .group-head p{margin:3px 0 0;font-size:12.5px;color:var(--sub)}
 .group-no{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--muted);padding-bottom:4px;white-space:nowrap}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .site-card{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:17px 17px 15px;
   background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
   transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
@@ -147,16 +138,12 @@ html[data-theme="dark"] .recent{color:#10122a}
 .theme-green{--accent:#0e8a5f;--soft:#e2f7ee}
 .theme-amber{--accent:#b96a00;--soft:#fff2dc}
 .theme-teal{--accent:#0b8088;--soft:#e0f6f6}
-.theme-sky{--accent:#1f74cc;--soft:#e6f3ff}
-.theme-rose{--accent:#cc463c;--soft:#ffece9}
 html[data-theme="dark"] .theme-violet{--accent:#9a93ff;--soft:#28264f}
 html[data-theme="dark"] .theme-blue{--accent:#6ea3ff;--soft:#18283f}
 html[data-theme="dark"] .theme-pink{--accent:#ff8db3;--soft:#3a2030}
 html[data-theme="dark"] .theme-green{--accent:#4fd3a3;--soft:#16332a}
 html[data-theme="dark"] .theme-amber{--accent:#f2b352;--soft:#3a2c14}
 html[data-theme="dark"] .theme-teal{--accent:#4cc9d1;--soft:#133035}
-html[data-theme="dark"] .theme-sky{--accent:#6db8ff;--soft:#172b41}
-html[data-theme="dark"] .theme-rose{--accent:#ff8a7e;--soft:#3b211f}
 
 /* 空状态 */
 .empty{margin-top:26px;padding:44px 20px;text-align:center;background:var(--card);border:1px dashed var(--line);border-radius:22px}
@@ -196,7 +183,7 @@ html[data-theme="dark"] .theme-rose{--accent:#ff8a7e;--soft:#3b211f}
   .hero-art{width:220px;right:-38px;bottom:-28px}
   .toolbar{gap:9px}
   .searchbox{height:46px;border-radius:14px}
-  .grid,.grid.cols-2{grid-template-columns:1fr;gap:12px}
+  .grid{grid-template-columns:1fr;gap:12px}
   .site-card{padding:16px 16px 14px;border-radius:20px}
   .group-head h2{font-size:18px}
 }
@@ -216,7 +203,7 @@ html[data-theme="dark"] .theme-rose{--accent:#ff8a7e;--soft:#3b211f}
         </div>
         <div class="brand-txt">
           <b>学习总站</b>
-          <span>8 个学习站 · 16,909 题</span>
+          <span>6 门医学专业课 · 11,393 题</span>
         </div>
       </div>
       <div class="head-right">
@@ -232,17 +219,16 @@ html[data-theme="dark"] .theme-rose{--accent:#ff8a7e;--soft:#3b211f}
   <section class="hero">
     <div class="hero-inner">
       <span class="hero-eyebrow">MY STUDY HUB</span>
-      <h1 class="hero-title">一个入口，<br>打开每一门刷题站</h1>
-      <p class="hero-sub">6 门医学专业课 + 2 个导游证备考站。每个站点独立练习、进度互不影响，点开卡片就能开始。</p>
+      <h1 class="hero-title">一个入口，<br>打开六门医学刷题站</h1>
+      <p class="hero-sub">医学统计学、诊断学、儿科学、药理学、口腔组织病理学、口腔解剖生理学。每个站点独立练习、进度互不影响，点开卡片就能开始。</p>
       <div class="hero-actions">
         <a class="btn-main" id="heroStart" href="#sites">挑一个开始 <span>→</span></a>
         <a class="btn-ghost" id="heroResume" href="#" hidden>继续上次：<span id="resumeName"></span></a>
       </div>
     </div>
     <div class="hero-stats" aria-label="收录统计">
-      <div class="hstat"><b>8</b><span>个学习站</span></div>
-      <div class="hstat"><b>16,909</b><span>道题</span></div>
-      <div class="hstat"><b>5</b><span>篇英文导游词</span></div>
+      <div class="hstat"><b>6</b><span>门医学专业课</span></div>
+      <div class="hstat"><b>11,393</b><span>道题</span></div>
     </div>
     <svg class="hero-art" viewBox="0 0 360 250" fill="none" aria-hidden="true">
       <path d="M14 212H346" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
@@ -256,20 +242,15 @@ html[data-theme="dark"] .theme-rose{--accent:#ff8a7e;--soft:#3b211f}
   <section class="toolbar" id="sites" aria-label="搜索与筛选">
     <label class="searchbox" for="search">
       <span aria-hidden="true">🔍</span>
-      <input id="search" type="search" placeholder="搜索科目：统计、口腔、药理、导游…" autocomplete="off">
+      <input id="search" type="search" placeholder="搜索科目：统计、口腔、药理、诊断…" autocomplete="off">
     </label>
-    <div class="chips" id="chips" role="tablist" aria-label="分类">
-      <button class="chip on" type="button" data-cat="all" role="tab" aria-selected="true">全部 <i>8</i></button>
-      <button class="chip" type="button" data-cat="med" role="tab" aria-selected="false">医学刷题 <i>6</i></button>
-      <button class="chip" type="button" data-cat="guide" role="tab" aria-selected="false">导游备考 <i>2</i></button>
-    </div>
   </section>
 
   <main id="app" aria-live="polite"></main>
 
   <footer class="foot">
-    <div><b>学习总站</b><span class="dot">·</span><span class="seg">8 个独立学习站，学习记录保存在各自浏览器里</span></div>
-    <div><span class="seg">医学刷题 6 站 11,393 题</span><span class="dot">·</span><span class="seg">导游备考 2 站 5,516 题 + 5 篇英文导游词</span></div>
+    <div><b>学习总站</b><span class="dot">·</span><span class="seg">6 个独立学习站，学习记录保存在各自浏览器里</span></div>
+    <div><span class="seg">医学统计学 · 诊断学 · 儿科学 · 药理学 · 口腔组织病理学 · 口腔解剖生理学</span></div>
   </footer>
 </div>
 
@@ -316,38 +297,28 @@ const SITES = [
     desc:'400 道客观题 + 90 道主观题，分段练习、背题、模拟考试一体化，把每个考点刷成本能。',
     tags:['客观 400','主观 90','分段练习'],
     keywords:'口腔解剖生理学 口腔解剖 牙体 解剖 生理 口腔'
-  },
-  {
-    id:'daoyou', cat:'guide', name:'导游考试刷题', theme:'sky', icon:'🧭', kicker:'16 套',
-    url:'https://zhengongyu9-prog.github.io/daoyou-quiz-2026/',
-    desc:'2026 导游资格考试：16 套押题、32 个练习单元、5280 题，含错题本、统计与背题模式。',
-    tags:['科一科二','科三科四','5280 题'],
-    keywords:'导游 导游证 导游考试 2026 押题 科一 科二 科三 科四 政策法规 地方导游'
-  },
-  {
-    id:'yunnan-guide', cat:'guide', name:'云南导游证 · 英语面试', theme:'rose', icon:'🎤', kicker:'5 篇',
-    url:'https://zhengongyu9-prog.github.io/yunnan-guide-english-interview/',
-    desc:'云南导游证英语现场考试伴学：5 篇英文导游词 + 236 道中英问答，带背诵进度与收藏。',
-    tags:['5 篇导游词','236 道问答','背诵进度'],
-    keywords:'云南 导游证 英语 面试 导游词 问答 口试 英文'
   }
 ];
 
 const GROUPS = [
-  { key:'med', title:'医学专业课刷题', sub:'6 个站 · 11,393 题 · 客观题自动判分，主观题对照参考答案', no:'SECTION 01', cls:'' },
-  { key:'guide', title:'导游证备考', sub:'2 个站 · 5,516 题 · 5 篇英文导游词', no:'SECTION 02', cls:'cols-2' }
+  { key:'med', title:'医学专业课刷题', sub:'6 个站 · 11,393 题 · 客观题自动判分，主观题对照参考答案', no:'SECTION 01', cls:'' }
 ];
 
 const LAST_KEY = 'study_hub_last_v1';
 const THEME_KEY = 'study_hub_theme_v1';
-const state = { cat:'all', q:'' };
+const state = { q:'' };
 
 const $ = (sel, root) => (root || document).querySelector(sel);
 const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function readLast(){
-  try { const id = localStorage.getItem(LAST_KEY); return SITES.some(s => s.id === id) ? id : ''; } catch(e){ return ''; }
+  try {
+    const id = localStorage.getItem(LAST_KEY);
+    if(SITES.some(s => s.id === id)) return id;
+    if(id) localStorage.removeItem(LAST_KEY);
+    return '';
+  } catch(e){ return ''; }
 }
 function refreshResume(){
   const last = readLast();
@@ -374,7 +345,6 @@ function cardHtml(s, i, last){
 }
 
 function matches(s){
-  if(state.cat !== 'all' && s.cat !== state.cat) return false;
   const words = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if(!words.length) return true;
   const hay = (s.name + ' ' + s.tags.join(' ') + ' ' + s.keywords).toLowerCase();
@@ -383,23 +353,17 @@ function matches(s){
 
 function render(){
   const last = readLast();
-  $$('#chips .chip').forEach(c => {
-    const on = c.dataset.cat === state.cat;
-    c.classList.toggle('on', on);
-    c.setAttribute('aria-selected', on ? 'true' : 'false');
-  });
-
   const list = SITES.filter(matches);
   const app = $('#app');
   if(!list.length){
     app.innerHTML = `<div class="empty">
       <div class="empty-ico" aria-hidden="true">🔍</div>
       <b>没有找到匹配的学习站</b>
-      <p>换个关键词试试，比如“统计”“口腔”“导游”。</p>
+      <p>换个关键词试试，比如“统计”“口腔”“药理”。</p>
       <button class="btn-ghost" id="clearFilter" type="button">清空筛选</button>
     </div>`;
     const btn = $('#clearFilter');
-    if(btn) btn.onclick = () => { state.q = ''; state.cat = 'all'; $('#search').value = ''; render(); };
+    if(btn) btn.onclick = () => { state.q = ''; $('#search').value = ''; render(); };
     return;
   }
 
@@ -419,14 +383,6 @@ function render(){
 
 /* 搜索 */
 $('#search').addEventListener('input', e => { state.q = e.target.value; render(); });
-
-/* 分类 */
-$('#chips').addEventListener('click', e => {
-  const b = e.target.closest('.chip');
-  if(!b) return;
-  state.cat = b.dataset.cat;
-  render();
-});
 
 /* 记录上次打开 */
 document.addEventListener('click', e => {
