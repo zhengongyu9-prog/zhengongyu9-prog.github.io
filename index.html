@@ -461,6 +461,8 @@ $('#themeBtn').addEventListener('click', () => {
 /* 启动 */
 refreshResume();
 render();
+/* 从刷题站按返回键时，页面可能来自 bfcache：重新读取“上次打开”并刷新界面 */
+window.addEventListener('pageshow', e => { if(e.persisted){ refreshResume(); render(); } });
 </script>
 </body>
 </html>
